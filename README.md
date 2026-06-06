@@ -24,7 +24,7 @@ Open the notebook and run all cells in order:
 
     jupyter notebook fraud_detection_icdm.ipynb
 
-Then select Kernel -> Restart & Run All. Total runtime is approximately 3 hours on an Apple M1 Pro (16 GB RAM). All tables and figures are saved to the icdm_results/ folder.
+Then select Kernel -> Restart & Run All. run an Apple M1 Pro (16 GB RAM). All tables and figures are saved to the icdm_results/ folder.
 
 ## Expected Results
 
